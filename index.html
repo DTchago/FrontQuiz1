@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevJobs</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1 class="logo">devjobs</h1>
+        <div class="theme-toggle">
+          <input type="checkbox" id="dark-mode-toggle" />
+          <label for="dark-mode-toggle">🌙</label>
+        </div>
+      </div>
+    </header>
+
+    <section id="job-list">
+      <div class="search-bar">
+        <div class="search-container">
+          <input
+            type="text"
+            placeholder="Filter by title, companies, expertise..."
+          />
+          <input type="text" placeholder="Filter by location..." />
+          <button class="filter-btn">Full Time Only</button>
+          <button class="search-btn">Search</button>
+        </div>
+      </div>
+
+      <main class="jobs-grid">
+        <div class="job-card" id="open-job">
+          <div class="company-logo scoot"></div>
+          <p class="date">5h ago • Full Time</p>
+          <h3>Senior Software Engineer</h3>
+          <p class="company">Scoot</p>
+          <p class="location">United Kingdom</p>
+        </div>
+
+        <div class="job-card">
+          <div class="company-logo blogr"></div>
+          <p class="date">20h ago • Part Time</p>
+          <h3>Haskell and PureScript Dev</h3>
+          <p class="company">Blogr</p>
+          <p class="location">United States</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo vector"></div>
+          <p class="date">1d ago • Part Time</p>
+          <h3>Midlevel Back End Engineer</h3>
+          <p class="company">Vector</p>
+          <p class="location">Russia</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo office"></div>
+          <p class="date">2d ago • Full Time</p>
+          <h3>Senior Application Engineer</h3>
+          <p class="company">Office Lite</p>
+          <p class="location">Japan</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo pod"></div>
+          <p class="date">2d ago • Full Time</p>
+          <h3>Remote DevOps Engineer</h3>
+          <p class="company">Pod</p>
+          <p class="location">Thailand</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo creative"></div>
+          <p class="date">4d ago • Part Time</p>
+          <h3>Desktop Support Manager</h3>
+          <p class="company">Creative</p>
+          <p class="location">Germany</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo pomodoro"></div>
+          <p class="date">1w ago • Full Time</p>
+          <h3>iOS Engineer</h3>
+          <p class="company">Pomodoro</p>
+          <p class="location">United States</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo maker"></div>
+          <p class="date">1w ago • Full Time</p>
+          <h3>Senior EJB Developer</h3>
+          <p class="company">Maker</p>
+          <p class="location">United Kingdom</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo coffeeroasters"></div>
+          <p class="date">1w ago • Full Time</p>
+          <h3>Senior Frontend Developer</h3>
+          <p class="company">Coffeeroasters</p>
+          <p class="location">Singapore</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo mastercraft"></div>
+          <p class="date">2w ago • Freelance</p>
+          <h3>App & Website Designer</h3>
+          <p class="company">Mastercraft</p>
+          <p class="location">United States</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo crowdfund"></div>
+          <p class="date">1mo ago • Part Time</p>
+          <h3>Fullstack Developer</h3>
+          <p class="company">Crowdfund</p>
+          <p class="location">New Zealand</p>
+        </div>
+        <div class="job-card">
+          <div class="company-logo typemaster"></div>
+          <p class="date">1mo ago • Part Time</p>
+          <h3>Technical Lead Engineer</h3>
+          <p class="company">Typemaster</p>
+          <p class="location">United Kingdom</p>
+        </div>
+      </main>
+
+      <div class="load-more">
+        <button>Load More</button>
+      </div>
+    </section>
+
+    <section id="job-details" class="hidden">
+      <div class="job-header">
+        <div class="job-header-content">
+          <div class="company-logo scoot big"></div>
+          <div>
+            <h2>Scoot</h2>
+            <p>scoot.com</p>
+          </div>
+        </div>
+        <button class="company-btn">Company Site</button>
+      </div>
+
+      <div class="job-body">
+        <p class="date">1w ago • Full Time</p>
+        <h2>Senior Software Engineer</h2>
+        <p class="location">United Kingdom</p>
+        <button class="apply-btn">Apply Now</button>
+
+        <p class="desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus
+          inventore, pariatur beatae eligendi minima unde doloribus enim
+          impedit, excepturi nulla cumque saepe reprehenderit itaque dolorum
+          suscipit repellendus aut!
+        </p>
+
+        <h3>Requirements</h3>
+        <ul>
+          <li>Morbi interdum mollis sapien. Sed ac risus.</li>
+          <li>Phasellus lacinia magna a ullamcorper laoreet.</li>
+          <li>Integer lacinia sollicitudin massa.</li>
+          <li>Cras metus.</li>
+        </ul>
+
+        <h3>What You Will Do</h3>
+        <ol>
+          <li>Morbi interdum mollis sapien. Sed ac risus.</li>
+          <li>Phasellus lacinia magna a ullamcorper laoreet.</li>
+          <li>Integer lacinia sollicitudin massa.</li>
+          <li>Cras metus.</li>
+        </ol>
+
+        <button class="back-btn">← Back to Jobs</button>
+      </div>
+
+      <div class="bottom-bar">
+        <div>
+          <h4>Senior Software Engineer</h4>
+          <p>Scoot</p>
+        </div>
+        <button class="apply-btn">Apply Now</button>
+      </div>
+    </section>
+
+    <script>
+      const jobList = document.getElementById("job-list");
+      const jobDetails = document.getElementById("job-details");
+      const openJob = document.getElementById("open-job");
+      const backBtn = document.querySelector(".back-btn");
+
+      openJob.addEventListener("click", () => {
+        jobList.classList.add("hidden");
+        jobDetails.classList.remove("hidden");
+        window.scrollTo(0, 0);
+      });
+
+      backBtn.addEventListener("click", () => {
+        jobDetails.classList.add("hidden");
+        jobList.classList.remove("hidden");
+        window.scrollTo(0, 0);
+      });
+    </script>
+  </body>
+</html>
